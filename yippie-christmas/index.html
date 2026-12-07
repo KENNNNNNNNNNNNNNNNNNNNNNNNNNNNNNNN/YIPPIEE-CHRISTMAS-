@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#13251f">
+  <meta name="description" content="Borrow, share, or donate Christmas decorations and bring a little extra warmth to someone's home this season.">
+  <title>YIPPIEE CHRISTMAS | A Little More Christmas for Everyone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800&family=Mountains+of+Christmas:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snowfall" aria-hidden="true"></div>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Yippiee Christmas home"><span class="brand-star">✦</span> YIPPIEE CHRISTMAS</a>
+      <div class="nav-links">
+        <a href="#top">Home</a>
+        <a href="#request">Make a request</a>
+        <a href="#gallery">Santa Paws</a>
+      </div>
+      <a class="nav-cta" href="#request">Let's spread joy <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="string-lights" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow"><span></span> A LITTLE EXTRA MAGIC, SHARED</p>
+      <h1>YIPPIEE<br><em>CHRISTMAS!</em></h1>
+      <p class="hero-copy">Not enough decorations? Have a few extras to spare? Let's make every home glow a little brighter this Christmas.</p>
+      <div class="hero-actions">
+        <a class="button button-gold" href="#request">Make someone's Christmas <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="#gallery">Meet the holiday guests <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-stamp" aria-label="Borrow, share, donate">
+        <span class="stamp-top">THE SPIRIT OF</span>
+        <strong>GIVING</strong>
+        <span class="stamp-bottom">IS THE BEST GIFT</span>
+        <span class="stamp-star" aria-hidden="true">✦</span>
+      </div>
+    </div>
+
+    <div class="hero-bottom-note"><span>✧</span> Warm hearts. Bright homes. Merry moments. <span>✧</span></div>
+  </header>
+
+  <main>
+    <section class="request-section" id="request" aria-labelledby="request-title">
+      <div class="section-heading">
+        <p class="eyebrow eyebrow-dark">THE MORE, THE MERRIER</p>
+        <h2 id="request-title">Make someone's <em>Christmas</em></h2>
+        <p>Whether you need a little sparkle or have some to give, there's a place for you here.</p>
+      </div>
+
+      <div class="request-layout">
+        <aside class="request-aside">
+          <div class="aside-photo" role="img" aria-label="A warmly lit Christmas street decorated for the holidays"></div>
+          <div class="aside-note">
+            <span class="note-mark" aria-hidden="true">❝</span>
+            <p>Christmas feels a little brighter when we make room for everyone to celebrate.</p>
+            <span class="note-signoff">— WITH A LITTLE YIPPIEE MAGIC</span>
+          </div>
+          <div class="quick-rules">
+            <h3>A tiny note before you begin</h3>
+            <p><span>✦</span> Borrow up to <strong>5 decorations</strong> at a time.</p>
+            <p><span>✦</span> Keep borrowed items for up to <strong>14 days</strong>.</p>
+            <p><span>✦</span> Sharing and donating are always welcome.</p>
+          </div>
+        </aside>
+
+        <div class="form-panel">
+          <div class="form-heading">
+            <span class="form-kicker">YOUR LITTLE CHRISTMAS REQUEST</span>
+            <h3>Let's get started!</h3>
+            <p>Choose your part in the giving season, then tell us a little about it. Fields marked <strong>*</strong> are required.</p>
+          </div>
+
+          <form id="decor-form" novalidate>
+            <fieldset class="role-fieldset">
+              <legend>Today, I'd like to... <span>*</span></legend>
+              <div class="role-options">
+                <label class="role-card">
+                  <input type="radio" name="role" value="Borrow" checked>
+                  <span class="role-icon" aria-hidden="true">🎁</span>
+                  <span class="role-name">Borrow</span>
+                  <span class="role-hint">I need decorations</span>
+                </label>
+                <label class="role-card">
+                  <input type="radio" name="role" value="Share">
+                  <span class="role-icon" aria-hidden="true">🕯️</span>
+                  <span class="role-name">Share</span>
+                  <span class="role-hint">I can lend some</span>
+                </label>
+                <label class="role-card">
+                  <input type="radio" name="role" value="Donate">
+                  <span class="role-icon" aria-hidden="true">💝</span>
+                  <span class="role-name">Donate</span>
+                  <span class="role-hint">I'd like to give</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="decoration-fieldset">
+              <legend id="items-legend">Choose decorations to borrow (up to 5) <span>*</span></legend>
+              <p class="field-help" id="items-help">Browse the little collection below and select the pieces you would love to borrow, share, or pass along.</p>
+              <div class="decoration-grid">
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Fairy lights &amp; LEDs">
+                  <span class="product-photo"><img src="images/decorations/fairy-lights.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">LIGHTING</span>
+                    <span class="product-name">Fairy lights &amp; LEDs</span>
+                    <span class="product-description">A soft, golden glow for any little corner.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Mini Christmas tree">
+                  <span class="product-photo"><img src="images/decorations/mini-christmas-tree.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">TREE DECOR</span>
+                    <span class="product-name">Mini Christmas tree</span>
+                    <span class="product-description">A little tree made for small spaces.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Decorative gift boxes">
+                  <span class="product-photo"><img src="images/decorations/gift-boxes.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">GIFTING</span>
+                    <span class="product-name">Decorative gift boxes</span>
+                    <span class="product-description">Festive accents for shelves and corners.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Reindeer figurine">
+                  <span class="product-photo"><img src="images/decorations/reindeer-figurine.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">FIGURINES</span>
+                    <span class="product-name">Reindeer figurine</span>
+                    <span class="product-description">A woodland-inspired holiday touch.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Snowman figurine">
+                  <span class="product-photo"><img src="images/decorations/snowman-figurine.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">FIGURINES</span>
+                    <span class="product-name">Snowman figurine</span>
+                    <span class="product-description">A cheerful winter friend for your home.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Gingerbread house">
+                  <span class="product-photo"><img src="images/decorations/gingerbread-house.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">MINIATURES</span>
+                    <span class="product-name">Gingerbread house</span>
+                    <span class="product-description">A sweet little holiday display.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Decorative candles">
+                  <span class="product-photo"><img src="images/decorations/decorative-candles.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">AMBIENCE</span>
+                    <span class="product-name">Decorative candles</span>
+                    <span class="product-description">Soft light for a cozy Christmas mood.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Christmas wreath">
+                  <span class="product-photo"><img src="images/decorations/christmas-wreath.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">GREENERY</span>
+                    <span class="product-name">Christmas wreath</span>
+                    <span class="product-description">A welcoming touch for your doorway.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Velvet bows &amp; ribbons">
+                  <span class="product-photo"><img src="images/decorations/velvet-bow.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">ACCENTS</span>
+                    <span class="product-name">Velvet bows &amp; ribbons</span>
+                    <span class="product-description">Dress up a tree, wreath, or gift.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Christmas ornaments">
+                  <span class="product-photo"><img src="images/decorations/christmas-ornaments.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">TREE DECOR</span>
+                    <span class="product-name">Christmas ornaments</span>
+                    <span class="product-description">Classic red and gold finishing touches.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Christmas stockings">
+                  <span class="product-photo"><img src="images/decorations/christmas-stockings.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">TEXTILES</span>
+                    <span class="product-name">Christmas stockings</span>
+                    <span class="product-description">A festive favorite for a mantel or wall.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Nutcracker figurine">
+                  <span class="product-photo"><img src="images/decorations/nutcracker.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">FIGURINES</span>
+                    <span class="product-name">Nutcracker figurine</span>
+                    <span class="product-description">A timeless Christmas keepsake.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Star tree topper">
+                  <span class="product-photo"><img src="images/decorations/tree-topper.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">TREE DECOR</span>
+                    <span class="product-name">Star tree topper</span>
+                    <span class="product-description">Give the top of your tree a sparkle.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Christmas garland">
+                  <span class="product-photo"><img src="images/decorations/christmas-garland.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">GREENERY</span>
+                    <span class="product-name">Christmas garland</span>
+                    <span class="product-description">Add a little greenery to shelves or rails.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Christmas village">
+                  <span class="product-photo"><img src="images/decorations/christmas-village.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">MINIATURES</span>
+                    <span class="product-name">Christmas village</span>
+                    <span class="product-description">A tiny winter scene with a warm glow.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+                <label class="decoration-card">
+                  <input type="checkbox" name="item" value="Decorative lantern">
+                  <span class="product-photo"><img src="images/decorations/decorative-lantern.webp" alt="" loading="lazy"><span class="photo-mark" aria-hidden="true">✦</span></span>
+                  <span class="product-info">
+                    <span class="product-category">LIGHTING</span>
+                    <span class="product-name">Decorative lantern</span>
+                    <span class="product-description">A cozy accent for a table or entryway.</span>
+                    <span class="selection-pill"><span class="selection-add">＋ Add to selection</span><span class="selection-selected">✓ Added</span></span>
+                  </span>
+                </label>
+              </div>
+              <p class="selection-count" id="selection-count" aria-live="polite">0 decorations selected · Choose your favorites</p>
+            </fieldset>
+
+            <div class="form-fields">
+              <div class="field">
+                <label for="fullname">Full name <span>*</span></label>
+                <input type="text" id="fullname" name="fullname" placeholder="Your full name" autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="email">Email address <span>*</span></label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email">
+              </div>
+              <div class="field field-wide">
+                <label for="phone">Contact number <span>*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. 09XX XXX XXXX" autocomplete="tel">
+              </div>
+            </div>
+
+            <div class="dates" id="date-row">
+              <div class="field">
+                <label for="pickup">Pickup date <span>*</span></label>
+                <input type="date" id="pickup" name="pickup">
+              </div>
+              <div class="field">
+                <label for="return">Return date <span>*</span></label>
+                <input type="date" id="return" name="return">
+              </div>
+            </div>
+
+            <div class="field message-field">
+              <label for="message" id="message-label">Message to the person sharing (optional)</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write a little note, wish, or helpful detail..."></textarea>
+            </div>
+
+            <div class="submit-row">
+              <button type="submit" class="button button-green" id="submit-btn">Send my request <span aria-hidden="true">✦</span></button>
+              <p><span aria-hidden="true">🔒</span> Your details are only used for this request.</p>
+            </div>
+          </form>
+
+          <div id="feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <div>
+          <p class="eyebrow">A VERY IMPORTANT HOLIDAY GUEST LIST</p>
+          <h2 id="gallery-title">Santa Paws' <em>Gallery</em></h2>
+          <p>Christmas animals, questionable holiday behavior, and a little dose of festive chaos.</p>
+        </div>
+        <div class="paw-badge" aria-hidden="true">🐾</div>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card gallery-card-tall">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/87/fa/27/87fa2715e1c34a4b1980bb9e23c975fd.jpg" alt="Holiday animal meme from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🐱</span></div>
+          <figcaption><span>THE HOLIDAY MOOD</span> Festive? We shall see.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/1b/ef/8d/1bef8d508e5957137c325a3b5ed12db3.jpg" alt="Funny animal meme from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🐾</span></div>
+          <figcaption><span>VERY SERIOUS BUSINESS</span> On the nice list. Probably.</figcaption>
+        </figure>
+        <figure class="gallery-card gallery-card-wide">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/96/60/78/9660786dfa02d2cfc44abc0ab32bbd57.jpg" alt="Festive animal image from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🎄</span></div>
+          <figcaption><span>SEASONAL NONSENSE</span> Just here for the treats.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/0b/47/71/0b47717bbd5d40e7a2ec1db97ca98de4.jpg" alt="Funny Christmas animal image from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🐶</span></div>
+          <figcaption><span>THE LITTLE HELPER</span> Helping in spirit only.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/d8/1f/98/d81f9802b818bf96f88f8b31b74aebe8.jpg" alt="Funny animal meme from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🐈</span></div>
+          <figcaption><span>FESTIVE CHAOS</span> It was like this when I got here.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/33/0d/4a/330d4a2d4c91cd4a05eef2c26c251228.jpg" alt="Holiday animal meme from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🦌</span></div>
+          <figcaption><span>THE GUEST OF HONOR</span> A little extra drama.</figcaption>
+        </figure>
+        <figure class="gallery-card gallery-card-wide">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/9f/30/67/9f3067c6bc17aa03bea7fab049e55980.jpg" alt="Festive meme image from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">✨</span></div>
+          <figcaption><span>HOLIDAY ENERGY</span> 100% sparkle, 0% supervision.</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <div class="gallery-image"><img src="https://i.pinimg.com/originals/ca/d3/33/cad33339e34517f602b5fac8c0c79832.jpg" alt="Funny animal image from the supplied gallery" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">😹</span></div>
+          <figcaption><span>THE FINAL BOSS</span> Guarding the snack table.</figcaption>
+        </figure>
+        <figure class="gallery-card gallery-card-tall">
+          <div class="gallery-image"><img src="https://media.istockphoto.com/id/1267541412/photo/happy-puppy-dog-celebrating-christmas-with-a-red-santa-claus-hat-and-smiling-expression.jpg?s=612x612&amp;w=0&amp;k=20&amp;c=-wBVGzelUHlNcqgHo6deincDocteKEI6UbkyEonP9jc=" alt="Happy puppy wearing a red Santa hat" loading="lazy" referrerpolicy="no-referrer"><span class="image-fallback">🐕</span></div>
+          <figcaption><span>SANTA'S LITTLE PAL</span> A certified good pup.</figcaption>
+        </figure>
+      </div>
+      <p class="gallery-footnote">A little silliness makes the season brighter. 🐾</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-brand-block">
+        <a class="footer-brand" href="#top"><span aria-hidden="true">✦</span> YIPPIEE CHRISTMAS</a>
+        <p class="footer-blurb">A little more Christmas, shared with a little more kindness. Because everyone deserves a home that feels merry and bright.</p>
+      </div>
+      <div class="footer-column">
+        <h3>Explore</h3>
+        <a href="#top">Welcome</a>
+        <a href="#request">Make a request</a>
+        <a href="#gallery">Santa Paws' Gallery</a>
+      </div>
+      <div class="footer-column">
+        <h3>A little reminder</h3>
+        <p>Borrow up to 5 decorations for up to 14 days.</p>
+        <p>Share what you can. Donate what you wish. Every little bit helps.</p>
+      </div>
+      <div class="footer-note">
+        <span class="footer-snowflake" aria-hidden="true">❄</span>
+        <p class="footer-title">May your days be<br>merry and bright.</p>
+        <span class="footer-flourish" aria-hidden="true">✦  ✧  ✦</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Made with warmth, kindness, and a little Yippiee magic. Merry Christmas! 🎄</p>
+      <p class="demo-note">Classroom project demo · Requests are displayed on this page and are not sent to a real organization.</p>
+      <a href="#top" class="back-top">BACK TO THE TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
